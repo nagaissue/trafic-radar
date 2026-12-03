@@ -23,3 +23,9 @@
 ### 2026-10-19
 - **作業内容**: `GLOSSARY.md` から `README.alpha.md` に含まれない用語を削除。
 - **詳細**: GTFS-RT、JWT、MapLibre GL JS、SES、SQS、スプリントを削除。
+
+### 2026-12-02
+- **作業内容**: Claude Code 向けの `CLAUDE.md` を新規作成。
+- **詳細**:
+  - `AGENTS.md` と `AI_POLICY.md` を取り込み、HANDOVER.mdへの追記と Conventional Commits のルールを明記。
+  - リポジトリが設計段階（コード未実装）であること、各ドキュメントの役割、`README.alpha.md` に基づく計画中のアーキテクチャと実装上の制約をまとめた。
