@@ -1,1 +1,1 @@
-[READMEのα版](README.alpha.md)
+[READMEアルファ版](README.alpha.md)
