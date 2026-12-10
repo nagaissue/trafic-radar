@@ -52,7 +52,6 @@ AIがリポジトリ内のファイルを編集したら、作業の最後に、
 
 ユーザーからコミットを指示されたら、Author と Committer の両方を `[使用AI] <noreply@anthropic.com>` にすること。
 
-- `Claude` を Author または Committer に指定しない。
 - git の `user.name` / `user.email` の設定には頼らず、コマンドで名前とメールアドレスを直接指定する
   - 例：`git -c user.name="[使用AI]" -c user.email="noreply@anthropic.com" commit --author="[使用AI] <noreply@anthropic.com>"`
 - コミットに含めるのは AI が編集したファイルだけにする
