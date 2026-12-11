@@ -1,2 +1,1 @@
-# Repository Guidelines
-[AGENTS.md](../AGENTS.md)
+@AGENTS.md
