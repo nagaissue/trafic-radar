@@ -50,9 +50,29 @@ AIがリポジトリ内のファイルを編集したら、作業の最後に、
 
 ## コミット
 
-ユーザーからコミットを指示されたら、Author と Committer の両方を `[使用AI] <noreply@anthropic.com>` にすること。
+ユーザーからコミットを指示されたら、Author と Committer の両方を `[使用AI] <[使用AIのメールアドレス]>` にすること。
 
+- 名前もメールアドレスも、コミットする AI 自身のものにする
+  - 例：Claude なら `Claude <noreply@anthropic.com>`
 - git の `user.name` / `user.email` の設定には頼らず、コマンドで名前とメールアドレスを直接指定する
-  - 例：`git -c user.name="[使用AI]" -c user.email="noreply@anthropic.com" commit --author="[使用AI] <noreply@anthropic.com>"`
+  - 例：`git -c user.name="[使用AI]" -c user.email="[使用AIのメールアドレス]" commit --author="[使用AI] <[使用AIのメールアドレス]>"`
 - コミットに含めるのは AI が編集したファイルだけにする
 - コミットメッセージは日本語で書く
+
+## Conventional Commits
+
+コミットメッセージと Issue のタイトルは [Conventional Commits](https://www.conventionalcommits.org/ja/v1.0.0/) に従うこと。
+
+- 形式：`種類(範囲): 説明`（範囲は省略してよい）
+  - 例：`feat: 渋滞情報の取得処理を追加`、`fix(map): 地図の表示ずれを修正`、`docs: README にセットアップ手順を追加`
+- 主な種類
+  - `feat`：新しい機能
+  - `fix`：不具合の修正
+  - `docs`：文書だけの変更
+  - `style`：動きに影響しない書式の変更（空白、整形など）
+  - `refactor`：機能の追加や修正を伴わないコードの整理
+  - `test`：テストの追加や修正
+  - `chore`：ビルドや補助ツール、設定などの変更
+  - `ci`：CI の設定の変更
+- 互換性のない変更は、種類の後に `!` を付ける（例：`feat!: API のレスポンス形式を変更`）か、本文の最後に `BREAKING CHANGE:` を書く
+- 種類と範囲は英語、説明は日本語で書く
