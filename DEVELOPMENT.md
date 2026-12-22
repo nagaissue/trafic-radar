@@ -1,6 +1,6 @@
 # trafic-radar 開発の進め方
 
-本書は、trafic-radarのアジャイル開発の進め方とスプリントの計画を定める。MVPの範囲、機能要件、技術基準は設計書（[README_WIP.md](README_WIP.md)）に、未決事項は[ToDo.md](ToDo.md)に記載する。
+本書は、trafic-radarのアジャイル開発の進め方とスプリントの計画を定める。MVPの範囲、機能要件、技術基準は設計書（[README.md](README.md)）に、未決事項は[ToDo.md](ToDo.md)に記載する。
 
 ## 1. 進め方の基本
 

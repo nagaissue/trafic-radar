@@ -1,6 +1,6 @@
 # 設計書のAI推論箇所の確認
 
-設計書（[README_WIP.md](README_WIP.md)）のうち、AIが推論・判断で書いたと思われる箇所の一覧。2026-12-11 時点の設計書を対象に、会話の履歴と[HANDOVER.md](HANDOVER.md)をもとに洗い出した。
+設計書（[README.md](README.md)）のうち、AIが推論・判断で書いたと思われる箇所の一覧。2026-12-11 時点の設計書を対象に、会話の履歴と[HANDOVER.md](HANDOVER.md)をもとに洗い出した。
 
 出典の区分：
 

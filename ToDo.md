@@ -1,6 +1,6 @@
 # ToDo
 
-trafic-radarの未決事項と、設計書（[README_WIP.md](README_WIP.md)）で記入待ちの項目をまとめる。決まった事項は設計書の該当する章に反映し、本ファイルでは削除せずに取り消し線を引く（[AGENTS.md](AGENTS.md)の「ToDo の管理」を参照）。
+trafic-radarの未決事項と、設計書（[README.md](README.md)）で記入待ちの項目をまとめる。決まった事項は設計書の該当する章に反映し、本ファイルでは削除せずに取り消し線を引く（[AGENTS.md](AGENTS.md)の「ToDo の管理」を参照）。
 
 ## 未決事項
 

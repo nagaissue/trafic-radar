@@ -2,6 +2,15 @@
 
 ## 変更履歴
 
+## 2026-12-23
+
+- 変更したファイル: `README.md`, `README_WIP.md`（削除）、`DEVELOPMENT.md`, `ToDo.md`, `AI_INFERENCE_REVIEW.md`, `HANDOVER.md`
+- 内容: 設計書 `README_WIP.md` の内容を `README.md` にマージし、`README_WIP.md` を削除しました。
+  - `README.md` の構成: 見出し「trafic-radar」、設計書の前書き、「ドキュメント一覧」、設計書の1〜11章の順。章番号と本文は変えていません。
+  - 「ドキュメント一覧」から `README_WIP.md` の行と、冒頭の README(WIP) へのリンクを削除しました。
+  - `DEVELOPMENT.md`、`ToDo.md`、`AI_INFERENCE_REVIEW.md` の設計書へのリンクを `README.md` に書き換えました。過去の記録にある `README_WIP.md` の記載は変えていません。
+- 次にやること: 設計書の見出し「アジャイル開発設計書」を `README.md` に残すか決める（今回は「trafic-radar」のみにした）。
+
 ## 2026-12-22
 
 - 変更したファイル: `AI_INFERENCE_REVIEW.md`, `README_WIP.md`, `HANDOVER.md`
