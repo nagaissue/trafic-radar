@@ -38,9 +38,9 @@
 
 | 章 | 該当する記述 | 確認結果 |
 | --- | --- | --- |
-| 9. 技術基準（ビルド設定の補足） | `gradle init` の既定はKotlin DSL | |
-| 9. 技術基準（ビルド設定の補足） | Gradleのビルド設定はGroovyかKotlinでしか書けない | |
-| 9. 技術基準（CI/CDの利用方針） | CodeQLはパブリックリポジトリでは無料、プライベートリポジトリでは有料のGitHub Code Securityが必要 | |
+| 9. 技術基準（ビルド設定の補足） | `gradle init` の既定はKotlin DSL | 採用（2026-12-22確認）。Gradle 8.2から既定がKotlin DSLになった。Groovy向けのプロジェクトの種類を選んだ場合だけGroovyが既定（[Build Init Plugin](https://docs.gradle.org/current/userguide/build_init_plugin.html)、[Gradle 8.2 Release Notes](https://docs.gradle.org/8.2-rc-3/release-notes.html)）。 |
+| 9. 技術基準（ビルド設定の補足） | Gradleのビルド設定はGroovyかKotlinでしか書けない | 修正（2026-12-22確認）。ビルドスクリプトはGroovyかKotlinで書くが、ビルドの処理はプラグインにすればJavaでも書ける。また、Kotlinの一部だけを使うDeclarative Gradle（`.gradle.dcl`）が試験段階にある（[Writing Build Scripts](https://docs.gradle.org/current/userguide/writing_build_scripts_intermediate.html)、[Declarative Gradle](https://blog.gradle.org/declarative-gradle)）。設計書の記述を「ビルドスクリプト」に限定する形に直した。Groovy DSLを使う結論は変えていない。 |
+| 9. 技術基準（CI/CDの利用方針） | CodeQLはパブリックリポジトリでは無料、プライベートリポジトリでは有料のGitHub Code Securityが必要 | 採用（2026-12-22確認）。プライベートリポジトリでは、GitHub TeamまたはEnterprise Cloudのプランも必要（FreeとProのプランではパブリックリポジトリのみ）。本リポジトリはパブリックのため無料で使える（[Code scanning with CodeQL](https://docs.github.com/en/code-security/concepts/code-scanning/codeql/codeql-code-scanning)、[Cannot enable CodeQL in a private repository](https://docs.github.com/en/code-security/code-scanning/troubleshooting-code-scanning/cannot-enable-codeql-in-a-private-repository)）。 |
 
 ## D. 推論ではないが、まだ確認していない内容
 

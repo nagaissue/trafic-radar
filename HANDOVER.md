@@ -2,6 +2,15 @@
 
 ## 変更履歴
 
+## 2026-12-22
+
+- 変更したファイル: `AI_INFERENCE_REVIEW.md`, `README_WIP.md`, `HANDOVER.md`
+- 内容: `AI_INFERENCE_REVIEW.md` の C（AI が書いた事実の説明）3件を Gradle と GitHub の公式資料で確認し、確認結果の列に結果と出典を記入しました。
+  - `gradle init` の既定が Kotlin DSL であること：採用（Gradle 8.2 から既定が Kotlin DSL）。
+  - Gradle のビルド設定は Groovy か Kotlin でしか書けないこと：修正。ビルドの処理はプラグインにすれば Java でも書けるため、`README_WIP.md` 9章「ビルド設定の補足」の記述を「ビルドスクリプト」に限定する形に直しました。Groovy DSL を使う結論は変えていません。
+  - CodeQL はプライベートリポジトリでは有料の GitHub Code Security が必要なこと：採用（GitHub Team または Enterprise Cloud のプランも必要。本リポジトリはパブリックのため無料）。
+- 次にやること: `AI_INFERENCE_REVIEW.md` の A・B・D を確認する。D の「Spring Boot 3.x」は `ToDo.md` の「Spring Bootのバージョン」と合わせて決める。
+
 ## 2026-12-11
 
 - 変更したファイル: `AI_INFERENCE_REVIEW.md`（新規）、`README.md`, `HANDOVER.md`

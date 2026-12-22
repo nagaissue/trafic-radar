@@ -166,7 +166,7 @@ flowchart LR
 
 技術スタックにKotlinを入れず、Javaを中心に開発する。
 
-- Gradleのビルド設定はJavaでは書けず、GroovyかKotlinのどちらかで書く必要がある。本プロジェクトではGroovy DSL（`build.gradle`）を使う。
+- Gradleのビルドスクリプトは、GroovyかKotlinで書く（Javaではビルドスクリプトを書けない）。本プロジェクトではGroovy DSL（`build.gradle`）を使う。
 - プロジェクトの雛形をSpring Initializrで作る場合は「Gradle - Groovy」を選ぶ。`gradle init` で作る場合は既定がKotlin DSLのため、`--dsl groovy` を指定する。
 - ビルド設定にもJava以外の言語を使わない場合はMaven（設定はXML）を選ぶ方法がある。本プロジェクトではGradleを採用しているため、Groovy DSLとする。
 
